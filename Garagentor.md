@@ -4,7 +4,7 @@ Dafür ist ein manueller Eintrag in die config.json (liegt unter .homebridge) no
 
 ```
 "special": [ { 
-    "name" : "Garage",
+    "name" : "Garage Tesla Roadster",
     "type" : "HM-THKL-GARAGEDOOR", 
     "parameter" : {
         "address_sensor_close": "Datenpunkt_Sensor_geschlossen",
