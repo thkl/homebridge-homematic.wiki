@@ -45,13 +45,13 @@ Beispiel HmIP-RF.00987654321:1.STATE
 
 message_actor_open und message_actor_close können weggelassen werden wenn Schaltaktoren benutzt werden. Default für diese Angaben ist {"on":1,"off":0}
 
-* delay_actor_open / delay_actor_close = Zeit in Sekunden bis nach der "Ein" Message die "Aus" Nachricht gesendet wird
+* delay_actor_open / delay_actor_close = Zeit in Sekunden bis nach der "Ein" Message die "Aus" Nachricht gesendet wird (kann weggelassen werden dann ist die Zeit auf 5sek eingestellt - wenn bsp nur als Trigger benutzt)
 
 * state_sensor_close = Zustand des Datenpunktes für den Geschlossen Sensor 
-zb 1 oder true
+zb 1 oder true (kann weggelassen werden dann wird true benutzt)
 
 * state_sensor_open = Zustand des Datenpunktes für den Geöffnet Sensor 
-zb 0 oder false
+zb 0 oder false (kann weggelassen werden dann wird true benutzt)
 
 
 Adressen und Stati können aus der CCU über das XML API gelesen werden : http://ipderccu/addons/xmlapi/statelist.cgi
