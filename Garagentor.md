@@ -43,6 +43,8 @@ Beispiel HmIP-RF.00987654321:1.STATE
 
 * message_actor_close = Array für die Nachrichten an den Schließen Aktor
 
+message_actor_open und message_actor_close können weggelassen werden wenn Schaltaktoren benutzt werden. Default für diese Angaben ist {"on":1,"off":0}
+
 * delay_actor_open / delay_actor_close = Zeit in Sekunden bis nach der "Ein" Message die "Aus" Nachricht gesendet wird
 
 * state_sensor_close = Zustand des Datenpunktes für den Geschlossen Sensor 
