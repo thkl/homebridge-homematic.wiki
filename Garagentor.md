@@ -7,10 +7,10 @@ Dafür ist ein manueller Eintrag in die config.json (liegt unter .homebridge) no
     "name" : "Garage",
     "type" : "HM-THKL-GARAGEDOOR", 
     "parameter" : {
-        "adress_sensor_close": "Datenpunkt_Sensor_geschlossen",
-        "adress_sensor_open": "Datenpunkt_Sensor_geöffnet",
-        "adress_actor_open": "Datenpunkt_Aktor_öffnen",
-        "adress_actor_close": "Datenpunkt_Aktor_schließen",
+        "address_sensor_close": "Datenpunkt_Sensor_geschlossen",
+        "address_sensor_open": "Datenpunkt_Sensor_geöffnet",
+        "address_actor_open": "Datenpunkt_Aktor_öffnen",
+        "address_actor_close": "Datenpunkt_Aktor_schließen",
         "message_actor_open": {"on":DatenDieFürEinZuSendenSind,"Off":DatenDieFürAusZuSendenSind},
         "message_actor_close": {"on":DatenDieFürEinZuSendenSind,"Off":DatenDieFürAusZuSendenSind},
         "delay_actor_open": ZeitZwischenBefehlEinUndAus,                
@@ -26,17 +26,17 @@ Dafür ist ein manueller Eintrag in die config.json (liegt unter .homebridge) no
 
 Parameter:
 
-* adress_sensor_close = Adresse des Datenpunktes für den Sensor der ein geschlossenes Tor erkennt.
+* address_sensor_close = Adresse des Datenpunktes für den Sensor der ein geschlossenes Tor erkennt.
 Die Adresse ist im CCU Format  Interface.Seriennummer:Kanal.Datenpunkt anzugeben.
 Beispiel : HmIP-RF.00123456789:1.STATE
 
-* adress_sensor_open = Adresse des Datenpunktes für den Sensor der ein geöffnetes Tor erkennt.
+* address_sensor_open = Adresse des Datenpunktes für den Sensor der ein geöffnetes Tor erkennt.
 (Dieser Punkt kann weggelassen werden. Dann wird der Close Sensor dafür benutzt.)
 
-* adress_actor_open = Adresse des Aktors der das Tor öffnet.
+* address_actor_open = Adresse des Aktors der das Tor öffnet.
 Beispiel HmIP-RF.00987654321:1.STATE
 
-* adress_actor_close = Adresse des Aktors der das Tor schließt.
+* address_actor_close = Adresse des Aktors der das Tor schließt.
 (Kann weggelassen werden wenn das Tor zb durch ansteuern des Öffnen Aktors geöffnet und geschlossen wird)
 
 * message_actor_open = Array für die zwei Nachrichten die dem Aktor gesendet werden um ein bzw aus geschalten zu werden. Bei Schaltaktoren ist das zb. {"on":1,"Off":0} ... Wenn eine virtuelle Taste benutzt wird, dann kann gibt es nur {"on":true}
