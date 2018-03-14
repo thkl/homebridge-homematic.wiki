@@ -43,7 +43,7 @@ Dafür ist ein manueller Eintrag in der config.json notwendig - diese liegt, wie
 ```
 
 ## Parameter
-| Parameter | Notwendig | Standard / Beispiel | Erklärung |
+| Parameter | Nötig | Standard / Bsp. | Erklärung |
 |---|-|--|---|
 | `address_sensor_close` | Ja | "HmIP-RF.0000D569951B4A:1.STATE" | Adresse des Datenpunktes für den Sensor der ein geschlossenes Tor erkennt. |
 | `address_sensor_open` | Nein | "HmIP-RF.0000D56992C24A:1.STATE" | Adresse des Datenpunktes für den Sensor der ein geöffnetes Tor erkennt. |
