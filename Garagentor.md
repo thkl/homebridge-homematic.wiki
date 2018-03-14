@@ -44,7 +44,7 @@ Dafür ist ein manueller Eintrag in der config.json notwendig - diese liegt, wie
 
 ## Parameter
 | Parameter | Notwendig | Standard / Beispiel | Erklärung |
-|---|---|---|---|
+|---|-|--|---|
 | `address_sensor_close` | Ja | "HmIP-RF.0000D569951B4A:1.STATE" | Adresse des Datenpunktes für den Sensor der ein geschlossenes Tor erkennt. |
 | `address_sensor_open` | Nein | "HmIP-RF.0000D56992C24A:1.STATE" | Adresse des Datenpunktes für den Sensor der ein geöffnetes Tor erkennt. |
 | `address_actor_open` | Ja | "BidCos-RF.OEQ0015193:1.STATE" | Adresse des Aktors der das Tor öffnet. |
