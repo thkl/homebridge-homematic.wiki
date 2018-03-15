@@ -55,6 +55,7 @@ Dafür ist ein manueller Eintrag in der config.json notwendig - diese liegt, wie
 | `delay_actor_close` | Nein | 5 | Zeit in Sekunden bis nach "Ein", die "Aus" Nachricht gesendet wird |
 | `state_sensor_close` | Nein | 1 | Zustand des Datenpunktes für den "Geschlossen" Sensor |
 | `state_sensor_open` | Nein | 0 | Zustand des Datenpunktes für den "Geöffnet" Sensor |
+| `sensor_requery_time` | Nein | 30 | Zeit in Sekunden bis nach Torbetätigung ein Abfragen der Sensoren läuft (wenn die Sensoren vorher den Zustand ändern wird dies natürlich auch beachtet)
 
 Die Adressen sind im CCU Format _Interface.Seriennummer:Kanal.Datenpunkt_ anzugeben.
 
