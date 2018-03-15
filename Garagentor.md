@@ -2,7 +2,7 @@ Der Garagentor Service ist etwas speziell. Er bezieht seine Informationen aus me
 
 _"Hey Siri, öffne das Garagentor"_
 
-Dafür ist ein manueller Eintrag in der config.json notwendig - diese liegt, wie ihr wissen solltet, in den meisten Fällen unter `.homebridge` oder `/var/lib/homebridge`:
+Dafür ist ein manueller Eintrag in der config.json notwendig - diese liegt, wie ihr wissen solltet, in den meisten Fällen unter `.homebridge` im Home Verzeichnis des Users, welcher homebridge startet. In den meissten Fällen ist das pi (also dann /home/pi/.homebridge)
 
 ## Erklärung
 ```
