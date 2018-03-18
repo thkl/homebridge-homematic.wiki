@@ -12,6 +12,6 @@ Kurze Info für die, die mit ...
 
 ... updaten. Somit wird dann nicht mehr auf die GitHub-Master-Version geupdatet, sondern auf die von @thkl publizierten [NPM-Versionen](https://www.npmjs.com/package/homebridge-homematic).
 
-**BTW:** So kann prüfen, ob es Updates per NPM gibt: `npm -g outdated --long`
+**BTW:** Mit diesem Befehl kann prüfen, ob es Updates per NPM gibt: `npm -g outdated --long`
 
 Viel Spaß!
