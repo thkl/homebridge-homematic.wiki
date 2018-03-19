@@ -35,7 +35,7 @@ Dafür ist ein manueller Eintrag in der config.json notwendig - diese liegt, wie
         "address_sensor_close": "HmIP-RF.0000D569951B4A:1.STATE",
         "state_sensor_close": 0,
         "address_actor_open": "BidCos-RF.OEQ0015193:1.STATE",
-        "message_actor_open": {"on":1,"off":0}
+        "message_actor_open": {"on":true,"off":false}
 } } ],
 "services": [ {
     "type": "HM-THKL-GARAGEDOOR", "service": "HomeMaticHomeKitGarageDoorService"
@@ -49,8 +49,8 @@ Dafür ist ein manueller Eintrag in der config.json notwendig - diese liegt, wie
 | `address_sensor_open` | Nein | "HmIP-RF.0000D56992C24A:1.STATE" | Adresse des Datenpunktes für den Sensor der ein geöffnetes Tor erkennt. |
 | `address_actor_open` | Ja | "BidCos-RF.OEQ0015193:1.STATE" | Adresse des Aktors der das Tor öffnet. |
 | `address_actor_close` | Nein | "BidCos-RF.OEQ0015194:1.STATE" | Adresse des Aktors der das Tor schließt. |
-| `message_actor_open` | Nein | {"on":1,"off":0} | Array für die Nachrichten an den "Öffnen" Aktor, die ihm gesendet werden um "Ein" bzw. "Aus" geschaltet zu werden. Bei Schaltaktoren ist das zum Beispiel: `{"on":1,"Off":0}`. Wenn eine virtuelle Taste benutzt wird, dann kann gibt es hier nur `{"on":true}` |
-| `message_actor_close` | Nein | {"on":1,"off":0} | Array für die Nachrichten an den "Schließen" Aktor |
+| `message_actor_open` | Nein | {"on":true,"off":false} | Array für die Nachrichten an den "Öffnen" Aktor, die ihm gesendet werden um "Ein" bzw. "Aus" geschaltet zu werden. Bei Schaltaktoren ist das zum Beispiel: `{"on":1,"Off":0}` oder `{"on":true,"off":false}`. Wenn eine virtuelle Taste benutzt wird, dann kann gibt es hier nur `{"on":true}` |
+| `message_actor_close` | Nein | {"on":true,"off":false} | Array für die Nachrichten an den "Schließen" Aktor |
 | `delay_actor_open` | Nein | 5 | Zeit in Sekunden bis nach "Ein", die "Aus" Nachricht gesendet wird |
 | `delay_actor_close` | Nein | 5 | Zeit in Sekunden bis nach "Ein", die "Aus" Nachricht gesendet wird |
 | `state_sensor_close` | Nein | 1 | Zustand des Datenpunktes für den "Geschlossen" Sensor |
