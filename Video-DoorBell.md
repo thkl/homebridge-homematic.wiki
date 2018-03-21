@@ -1,0 +1,32 @@
+Es gibt die Möglichkeit eine Kamera mit einem Türöffner und einem Klingelsensor zusammen zu einem Homekit VideoDoorBell Device zu verknüpfen.
+
+Folgende Einträge sind in der config.json dafür notwendig:
+
+```
+{	
+	"name" : "FrontDoor",
+	"type" : "HM-THKL-VIDEODOORBELL",
+	"parameter" : {
+		"camera" : {
+	        "name": "Front Door",
+    			"videoConfig": {
+				"source": "-re -i rtsp://url_to_rtsp_of_your_camera/livestream2",
+    				"stillImageSource": "-i http://url_of_a_jpg_snapshot_from_ur_camera",
+		    		"maxStreams": 2,
+		    		"maxWidth": 640,
+		    		"maxHeight": 480,
+		    		"maxFPS": 30
+				}
+			},			
+			"address_key_event" : "BidCos-RF.1234567:1.PRESS_SHORT",
+			"address_unlock_actor":"BidCos-RF.ABC12345:1.STATE"
+		}
+```
+
+address_key_event entspricht der Adresse des Klingelsensors (oder jedes anderen Sensors der ausgelöst wird, wenn der Postmann klingelt
+
+address_unlock_actor ist die Adresse des Datenpunktes für den Türöffner. Im Normalfall wird eine 1 gesendet.
+Das kann aber mit unter command_unlock_actor eingestellt werden.
+
+
+Auf dem Raspberry Pi muss ffmpeg installiert sein. Wie das geht steht hier : https://github.com/KhaosT/homebridge-camera-ffmpeg/wiki/Raspberry-PI
