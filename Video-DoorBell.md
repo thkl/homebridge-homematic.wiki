@@ -23,6 +23,15 @@ Folgende Einträge sind in der config.json dafür notwendig:
 		}
 ```
 
+Damit das Homematic Plugin weiß, was es damit machen soll muss in der config.json noch unter services dies hier eingerichtet werden:
+
+```
+{   
+   "type": "HM-THKL-VIDEODOORBELL",
+   "service": "HomeMaticHomeKitDoorBellVideoService"
+}
+```
+
 address_key_event entspricht der Adresse des Klingelsensors (oder jedes anderen Sensors der ausgelöst wird, wenn der Postmann klingelt
 
 address_unlock_actor ist die Adresse des Datenpunktes für den Türöffner. Im Normalfall wird eine 1 gesendet.
