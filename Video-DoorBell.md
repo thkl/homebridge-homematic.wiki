@@ -1,6 +1,11 @@
 Es gibt die Möglichkeit eine Kamera mit einem Türöffner und einem Klingelsensor zusammen zu einem Homekit VideoDoorBell Device zu verknüpfen.
 
-Folgende Einträge sind in der config.json dafür notwendig:
+Folgende Einträge sind in der config.json dafür als eine neues Element von "special" notwendig:
+```
+"special": [ .... ] 
+
+```
+und bei ... muss 
 
 ```
 {	
