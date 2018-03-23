@@ -37,5 +37,6 @@ address_key_event entspricht der Adresse des Klingelsensors (oder jedes anderen 
 address_unlock_actor ist die Adresse des Datenpunktes für den Türöffner. Im Normalfall wird eine 1 gesendet.
 Das kann aber mit unter command_unlock_actor eingestellt werden.
 
-
 Auf dem Raspberry Pi muss ffmpeg installiert sein. Wie das geht steht hier : https://github.com/KhaosT/homebridge-camera-ffmpeg/wiki/Raspberry-PI
+
+![](https://camo.githubusercontent.com/ec712564dbcb72721545525072e6df7395ded374/68747470733a2f2f692e696d6775722e636f6d2f756b6a4e5243372e6a7067)
