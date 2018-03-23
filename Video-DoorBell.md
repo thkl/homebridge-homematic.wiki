@@ -43,6 +43,20 @@ address_key_event entspricht der Adresse des Klingelsensors (oder jedes anderen 
 
 address_unlock_actor ist die Adresse des Datenpunktes für den Türöffner. Im Normalfall wird eine 1 gesendet.
 Das kann aber mit unter command_unlock_actor eingestellt werden.
+Der Syntax ist 
+
+```
+"command_unlock_actor" : {"on":true,"off":false}
+```
+
+Es wenn ein Off Kommando gesendet werden soll, kann dies um X Sekunden verzögert werden.
+Diese Zeit kann mit:
+
+```
+"ontime_unlock_actor" : 10
+```
+
+eingestellt werden. Vorgabe sind 5sek.
 
 Auf dem Raspberry Pi muss ffmpeg installiert sein. Wie das geht steht hier : https://github.com/KhaosT/homebridge-camera-ffmpeg/wiki/Raspberry-PI
 
