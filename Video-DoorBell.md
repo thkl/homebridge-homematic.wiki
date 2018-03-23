@@ -65,4 +65,9 @@ eingestellt werden. Vorgabe sind 5sek.
 
 Auf dem Raspberry Pi muss ffmpeg installiert sein. Wie das geht steht hier : https://github.com/KhaosT/homebridge-camera-ffmpeg/wiki/Raspberry-PI
 
+
+**WICHTIG**
+
+Die Kamera wird nicht innerhalb der bestehenden Homebridge angezeigt. Diese muss als eigenes Gerät hinzugefügt werden. Der PIN ist der Gleiche wie zum Hinzufügen der Homebridge. (siehe pin in der config.json)
+
 ![](https://camo.githubusercontent.com/ec712564dbcb72721545525072e6df7395ded374/68747470733a2f2f692e696d6775722e636f6d2f756b6a4e5243372e6a7067)
