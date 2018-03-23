@@ -41,6 +41,11 @@ Damit das Homematic Plugin weiß, was es damit machen soll muss in der config.js
 
 address_key_event entspricht der Adresse des Klingelsensors (oder jedes anderen Sensors der ausgelöst wird, wenn der Postmann klingelt
 
+Im Normalfall werden ja KEY Kanäle für sowas verwendet. Also entweder eine Virtuelle Taste oder ein Klingelsensor. Sollte ein anderes Gerät auf das Klingeln reagieren, was zwei Zustände kennt (also Klingel gedrückt und wieder losgelassen) kann auch nur auf einen dieser gesendeten Zustände reagiert werden.
+
+Auf welchen das Klingeln erkannt werden soll kann mit "state_key_event": .... festgelegt werden.
+
+
 address_unlock_actor ist die Adresse des Datenpunktes für den Türöffner. Im Normalfall wird eine 1 gesendet.
 Das kann aber mit unter command_unlock_actor eingestellt werden.
 Der Syntax ist 
