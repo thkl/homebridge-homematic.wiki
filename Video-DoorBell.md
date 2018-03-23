@@ -26,6 +26,8 @@ und bei ... muss
 			"address_key_event" : "BidCos-RF.1234567:1.PRESS_SHORT",
 			"address_unlock_actor":"BidCos-RF.ABC12345:1.STATE"
 		}
+
+}
 ```
 
 Damit das Homematic Plugin weiß, was es damit machen soll muss in der config.json noch unter services dies hier eingerichtet werden:
