@@ -77,9 +77,12 @@ Die Kamera wird nicht innerhalb der bestehenden Homebridge angezeigt. Diese muss
 
 Optional kann ein PIR (oder auch jedes andere Gerät welches einen Event auslöst) zusätzlich noch eingebunden werden. Das passiert über den "pir" Eintrag in der Config. Hier muss wieder die Adresse des auslösenden Datenpunktes hinterlegt werden. Wird ein "pir" Eintrag gefunden, wird dem Door Device ein Motion Detector hinzugefügt. Dieser sendet dann auch Push Nachrichten mit einem Snapshot der Kamera.
 
+## Google Drive
+
 Die Snapshots welche der PIR Event auslöst können optional auf einem Google Drive Konto gespeichert werden.
 
-Setup Google Drive für Snapshot Upload:
+### Setup Google Drive für Snapshot Upload:
+
 Durchlaufen der Einrichtungserklärung :
 https://developers.google.com/drive/v3/web/quickstart/nodejs
 Schritt 1-h -> das Verzeichnis zur Ablage der Datei  ist .homebridge (dort wo die config.json liegt)
@@ -87,7 +90,12 @@ Schritt 2 und 3 überspringen
 In Schritt 4 die quickstart.js folgendermaßen aufrufen
 node /usr/lib/node_modules/homebridge-homematic/ChannelServices/quickstart.js
 
+Hinweis für die GitHub Version. Es müssen folgende zwei node module manuell installiert werden:
 
+```
+sudo npm install -g googleapis@^18.0.0 --save
+sudo npm install -g google-auth-library@0.* --save
+```
 
 
 ![](https://camo.githubusercontent.com/ec712564dbcb72721545525072e6df7395ded374/68747470733a2f2f692e696d6775722e636f6d2f756b6a4e5243372e6a7067)
