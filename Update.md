@@ -2,6 +2,10 @@ Kurze Info für die, die mit ...
 
 `npm install thkl/homebridge-homematic#master -g --unsafe-perm`
 
+ODER
+
+`npm install thkl/homebridge-homematic#develop -g --unsafe-perm`
+
 ... auf die unstabile, inoffizielle **GitHub-#Master**, zum Testen, aktualisiert haben, können nun mit ...
 
 `npm install homebridge-homematic@latest -g --unsafe-perm`
