@@ -72,16 +72,18 @@ Auf dem Raspberry Pi muss ffmpeg installiert sein. Wie das geht steht hier : htt
 VideoConfig Parameter:
 Es können diverse Parameter im Abschnitt videoConfig übergeben werden:
 
-source = RTSP Url für den Motion Stream der Kamera
-stillImageSource = URL für den Snapshot der Kamera
-maxWidth = maximale Breite des Bildes
-maxHeight = maximale Höhe des Bildes
-maxFPS (default 30) = Frames per Second
-maxBitrate = maximale Bitrate des Streams
-vcodec (default libx264) = Motion Codec
-acodec (default libfdk_aac) = Audio Codec
-packetsize (default 1316) = Paketgröße
-audio = true -> Audio soll mit übertragen werden 
+| Parameter | Standard / Bsp. | Erklärung |
+|---|--|---|
+|`source`|  |RTSP Url für den Motion Stream der Kamera|
+|`stillImageSource`|  |URL für den Snapshot der Kamera|
+|`maxWidth`|  |maximale Breite des Bildes|
+|`maxHeight`|  |maximale Höhe des Bildes|
+|`maxFPS`| 30 |Frames per Second|
+|`maxBitrate`|  |maximale Bitrate des Streams|
+|`vcodec`| libx264 |Motion Codec|
+|`acodec`| libfdk_aac |Audio Codec|
+|`packetsize`| 1316 |Paketgröße|
+|`audio`|  |true -> Audio soll mit übertragen werden |
 
 **WICHTIG**
 
