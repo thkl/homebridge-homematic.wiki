@@ -20,7 +20,8 @@ und bei ... muss
 		    		"maxStreams": 2,
 		    		"maxWidth": 640,
 		    		"maxHeight": 480,
-		    		"maxFPS": 30
+		    		"maxFPS": 30,
+		    		"vcodec":"libx264"
 				}
 			},			
 			"address_key_event" : "BidCos-RF.1234567:1.PRESS_SHORT",
@@ -80,7 +81,7 @@ Es können diverse Parameter im Abschnitt videoConfig übergeben werden:
 |`maxHeight`|  |maximale Höhe des Bildes|
 |`maxFPS`| 30 |Frames per Second|
 |`maxBitrate`|  |maximale Bitrate des Streams|
-|`vcodec`| libx264 |Motion Codec|
+|`vcodec`| libx264 || h264_omx |Motion Codec|
 |`acodec`| libfdk_aac |Audio Codec|
 |`packetsize`| 1316 |Paketgröße|
 |`audio`|  |true -> Audio soll mit übertragen werden |
