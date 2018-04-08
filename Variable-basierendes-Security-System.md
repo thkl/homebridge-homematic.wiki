@@ -10,6 +10,7 @@ Diese Variable kann folgende Werte annehmen:
 
 Die CCU sendet leider keine Events wenn sich eine Variable ändert. Daher ist hier ein Trigger in Form einer virtuellen Taste nötig. Diese Taste wird durch ein Programm gedrückt, wenn sich der Wert der Variable ändert:
 
+![](https://user-images.githubusercontent.com/884355/38471093-a10920a8-3b6c-11e8-9f8b-4ef0025bdf3c.png)
 
 In der config.json muss jetzt folgender Eintrag erstellt werden:
 
