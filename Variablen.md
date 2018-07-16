@@ -4,7 +4,7 @@ Variablen (wahr/falsch || true/false) können als Schalter / Switch in HomeKit 
 
 Jedoch wird der Status dieser Variablen  nicht automatisch aktualisiert! Das Problem ist, das die CCU keine Events sendet, wenn sich eine Variable ändert, aber da gibt es eine Lösung über eine virtuelle Taste.
 
-Der Name der virtuelle Taste (aus dem WebIF) muss in der config.json unter `variable_update_trigger_channel` eingetragen werden. ("Homebridge Trigger" oder vor der Änderung des Namens "HM-RCV-50 BidCoS-RF:50")
+Der Name der virtuelle Taste (aus dem WebIF) muss in der `config.json` unter `variable_update_trigger_channel` eingetragen werden. ("Homebridge Trigger" oder vor der Änderung des Namens "HM-RCV-50 BidCoS-RF:50")
 
 `"variable_update_trigger_channel":"Homebridge Trigger",`
 
