@@ -1,6 +1,14 @@
 Mit der Klasse https://github.com/thkl/homebridge-homematic/blob/develop/ChannelServices/HomeMaticHomeKitSpecialSwitchService.js ist es möglich, Switch Aktoren flexibler darzustellen.
 
-Damit Homebridge-Homematic weiss, welche Darstellung gewünscht ist, muss in der config.json für jeden dieser Aktoren ein Eintrag angelegt werden.
+Damit Homebridge-Homematic weiss, welche Darstellung gewünscht ist, muss in der config.json unter 
+
+```
+"special":[
+
+]
+```
+
+für jeden dieser Aktoren ein Eintrag angelegt werden.
 
 Beispiel:
 
