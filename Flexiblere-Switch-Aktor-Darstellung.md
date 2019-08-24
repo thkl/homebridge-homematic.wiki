@@ -23,7 +23,8 @@ Beispiel:
 }
 ```
 
-Als Typen stehen Lightbulb , Outlet , Switch , Fan zur Verfügung.
+Als Typen ("switchtype") stehen Lightbulb , Outlet , Switch , Fan zur Verfügung.
+Der Name ("name") wird verwendet um das Gerät in HomeKit zu benennen.
 
 Zusätzlich muss ein Eintrag unter services für die Serviceclass in der config.json erfolgen:
 
